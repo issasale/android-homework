@@ -30,4 +30,21 @@
 
     <string name="coroutines_progress">Завершено: %1$d из %2$d</string>
     <string name="invalid_coroutines_count">Введите число от 1 до 100</string>
+    <string name="notifications_title">Уведомления</string>
+    <string name="notification_title_label">Заголовок уведомления</string>
+    <string name="notification_text_label">Текст уведомления</string>
+    <string name="notification_ongoing">Не удалять уведомление смахиванием</string>
+    <string name="notification_importance">Важность: %1$s</string>
+    <string name="notification_send">Отправить уведомление</string>
+
+    <string name="notification_permission_warning">Для нормальной работы приложения нужно предоставить разрешение на показ уведомлений</string>
+    <string name="notification_open_settings">Открыть настройки</string>
+
+    <string name="notification_empty_fields">Введите заголовок и текст уведомления</string>
+    <string name="notification_sent">Уведомление отправлено. ID: %1$d</string>
+    <string name="notification_disabled">Уведомления отключены в настройках</string>
+
+    <string name="channel_min">Минимальная важность</string>
+    <string name="channel_default">Обычная важность</string>
+    <string name="channel_high">Высокая важность</string>
 </resources>
